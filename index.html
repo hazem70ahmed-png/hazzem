@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مذاق العالم — مطعم متنوع</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== NAV ===================== -->
+    <nav>
+        <span class="logo">مذاق <span>العالم</span></span>
+        <ul>
+            <li><a href="#menu">القائمة</a></li>
+            <li><a href="#experience">تجربتنا</a></li>
+            <li><a href="#reviews">آراء الزبائن</a></li>
+            <li><a href="#reservation">احجز طاولة</a></li>
+        </ul>
+    <button class="nav-btn" onclick="document.getElementById('reservation').scrollIntoView({behavior:'smooth'})">احجز الآن</button>
+    </nav>
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-lines"></div>
+    <div class="hero-content">
+    <span class="hero-tag">✦ مطعم عالمي فاخر</span>
+    <h1>
+        نكهات من
+        <em>كل زاوية</em>
+        من العالم
+    </h1>
+        <p>تجربة طعام استثنائية تجمع أشهى الأطباق من المطابخ العالمية في مكان واحد — من طوكيو إلى روما إلى الرياض.</p>
+    <div class="hero-btns">
+        <button class="btn-primary" onclick="document.getElementById('menu').scrollIntoView({behavior:'smooth'})">استكشف القائمة</button>
+        <button class="btn-outline" onclick="document.getElementById('reservation').scrollIntoView({behavior:'smooth'})">احجز طاولة</button>
+    </div>
+    </div>
+    <div class="hero-visual">
+    <div class="hero-img-wrap">
+      <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=520&h=520&fit=crop" alt="مذاق العالم">
+      <div class="hero-img-ring"></div>
+      <div class="hero-img-ring hero-img-ring2"></div>
+      <div class="hero-float-badge hero-float-3">🥖 عربي</div>
+      <div class="hero-float-badge hero-float-1">🍣 ياباني</div>
+      <div class="hero-float-badge hero-float-2">🍕 إيطالي</div>
+      <div class="hero-float-badge hero-float-5">🌮 مكسيكي</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== STATS ===================== -->
+<div class="stats">
+  <div class="stat">
+    <span class="stat-num">+200</span>
+    <span class="stat-label">طبق متنوع</span>
+  </div>
+  <div class="stat-div"></div>
+  <div class="stat">
+    <span class="stat-num">18</span>
+    <span class="stat-label">مطبخ عالمي</span>
+  </div>
+  <div class="stat-div"></div>
+  <div class="stat">
+    <span class="stat-num">+5k</span>
+    <span class="stat-label">زبون سعيد</span>
+  </div>
+  <div class="stat-div"></div>
+  <div class="stat">
+    <span class="stat-num">12</span>
+    <span class="stat-label">سنة خبرة</span>
+  </div>
+</div>
+
+<!-- ===================== MENU ===================== -->
+<section class="categories" id="menu">
+  <div class="reveal">
+    <span class="section-tag">✦ قائمتنا</span>
+    <h2 class="section-title">اختر من مطابخ العالم</h2>
+    <p class="section-sub">كل طبق يُحضَّر بمكونات طازجة وعلى يد أفضل الطهاة المتخصصين في مطبخه.</p>
+  </div>
+
+  <div class="filter-bar reveal">
+    <button class="filter-btn active" onclick="filterMenu('all', this)">🌍 الكل</button>
+    <button class="filter-btn" onclick="filterMenu('arabic', this)">🥖 عربي</button>
+    <button class="filter-btn" onclick="filterMenu('japanese', this)">🍱 ياباني</button>
+    <button class="filter-btn" onclick="filterMenu('italian', this)">🍝 إيطالي</button>
+    <button class="filter-btn" onclick="filterMenu('mexican', this)">🌮 مكسيكي</button>
+    <button class="filter-btn" onclick="filterMenu('indian', this)">🍛 هندي</button>
+    <button class="filter-btn" onclick="filterMenu('american', this)">🍔 أمريكي</button>
+  </div>
+
+  <div class="menu-grid" id="menuGrid">
+
+    <!-- Arabic -->
+    <div class="menu-card visible" data-cat="arabic">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?w=400&h=220&fit=crop" alt="كبسة لحم">
+        <span class="card-badge gold">الأكثر طلباً</span>
+      </div>
+      <div class="card-body">
+        <span class="card-origin">🇸🇦 عربي</span>
+        <h3 class="card-name">كبسة لحم</h3>
+        <p class="card-desc">كبسة بالأرز البسمتي واللحم المطبوخ على الحطب مع التوابل العربية الأصيلة.</p>
+        <div class="card-footer">
+          <div class="card-price">920<span> ج . م</span></div>
+          <button class="add-btn" onclick="addToCart('كبسة لحم')">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card visible" data-cat="arabic">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?w=400&h=220&fit=crop" alt="شاورما دجاج">
+      </div>
+      <div class="card-body">
+        <span class="card-origin">🇱🇧 لبناني</span>
+        <h3 class="card-name">شاورما دجاج</h3>
+        <p class="card-desc">شاورما دجاج طازجة مع صوص الثوم والخضار المشكلة على خبز عربي محمص.</p>
+        <div class="card-footer">
+          <div class="card-price">199<span> ج . م </span></div>
+          <button class="add-btn" onclick="addToCart('شاورما دجاج')">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card visible" data-cat="arabic">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=400&h=220&fit=crop" alt="مسقوف سمك">
+      </div>
+      <div class="card-body">
+        <span class="card-origin">🇮🇶 عراقي</span>
+        <h3 class="card-name">مسقوف سمك</h3>
+        <p class="card-desc">سمك السبور المشوي على الفحم مع التوابل العراقية والبصل والطماطم.</p>
+        <div class="card-footer">
+          <div class="card-price">430<span> ج . م </span></div>
+          <button class="add-btn" onclick="addToCart('مسقوف سمك')">+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Japanese -->
+    <div class="menu-card visible" data-cat="japanese">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=400&h=220&fit=crop" alt="سوشي ميكس">
+        <span class="card-badge">جديد</span>
+      </div>
+      <div class="card-body">
+        <span class="card-origin">🇯🇵 ياباني</span>
+        <h3 class="card-name">سوشي ميكس</h3>
+        <p class="card-desc">تشكيلة من أفضل أنواع السوشي — سالمون، تونة، جمبري — مع صوص الصويا الياباني.</p>
+        <div class="card-footer">
+          <div class="card-price">619<span> ج . م </span></div>
+          <button class="add-btn" onclick="addToCart('سوشي ميكس')">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card visible" data-cat="japanese">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=400&h=220&fit=crop" alt="رامن دجاج">
+      </div>
+      <div class="card-body">
+        <span class="card-origin">🇯🇵 ياباني</span>
+        <h3 class="card-name">رامن دجاج</h3>
+        <p class="card-desc">شوربة رامن غنية مع نودل القمح الطري وصدر الدجاج وبيضة نصف مسلوقة.</p>
+        <div class="card-footer">
+          <div class="card-price">809<span> ج . م </span></div>
+          <button class="add-btn" onclick="addToCart('رامن دجاج')">+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Italian -->
+    <div class="menu-card visible" data-cat="italian">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=400&h=220&fit=crop" alt="بيتزا مارغريتا">
+        <span class="card-badge gold">شيف ينصح</span>
+      </div>
+      <div class="card-body">
+        <span class="card-origin">🇮🇹 إيطالي</span>
+        <h3 class="card-name">بيتزا مارغريتا</h3>
+        <p class="card-desc">بيتزا إيطالية أصلية بعجينة ناعمة وصوص الطماطم الطازجة وجبن الموزاريلا الممتاز.</p>
+        <div class="card-footer">
+          <div class="card-price">501<span> ج . م </span></div>
+          <button class="add-btn" onclick="addToCart('بيتزا مارغريتا')">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card visible" data-cat="italian">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1612874742237-6526221588e3?w=400&h=220&fit=crop" alt="باستا كاربونارا">
+      </div>
+      <div class="card-body">
+        <span class="card-origin">🇮🇹 إيطالي</span>
+        <h3 class="card-name">باستا كاربونارا</h3>
+        <p class="card-desc">سباغيتي بصوص الكريمة وقطع الباكون المقرمش وجبن البارميزان المبشور.</p>
+        <div class="card-footer">
+          <div class="card-price">554<span> ج . م </span></div>
+          <button class="add-btn" onclick="addToCart('باستا كاربونارا')">+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mexican -->
+    <div class="menu-card visible" data-cat="mexican">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=400&h=220&fit=crop" alt="تاكو لحم">
+      </div>
+      <div class="card-body">
+        <span class="card-origin">🇲🇽 مكسيكي</span>
+        <h3 class="card-name">تاكو لحم</h3>
+        <p class="card-desc">تاكو بالخبز المكسيكي مع لحم البقر المتبل والأفوكادو الطازج والسالسا.</p>
+        <div class="card-footer">
+          <div class="card-price">449<span> ج . م </span></div>
+          <button class="add-btn" onclick="addToCart('تاكو لحم')">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card visible" data-cat="mexican">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1506280754576-f6fa8a873550?w=400&h=220&fit=crop" alt="غواكامولي فريش">
+        <span class="card-badge">نباتي</span>
+      </div>
+      <div class="card-body">
+        <span class="card-origin">🇲🇽 مكسيكي</span>
+        <h3 class="card-name">غواكامولي فريش</h3>
+        <p class="card-desc">أفوكادو طازج محضر لحظياً مع الطماطم والليمون والكزبرة يُقدم مع الناتشوز.</p>
+        <div class="card-footer">
+          <div class="card-price">199<span> ج . م </span></div>
+          <button class="add-btn" onclick="addToCart('غواكامولي')">+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Indian -->
+    <div class="menu-card visible" data-cat="indian">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=400&h=220&fit=crop" alt="باتر تشيكن">
+        <span class="card-badge gold">الأكثر طلباً</span>
+      </div>
+      <div class="card-body">
+        <span class="card-origin">🇮🇳 هندي</span>
+        <h3 class="card-name">باتر تشيكن</h3>
+        <p class="card-desc">دجاج طري في صوص الكريمة والطماطم الهندي مع خبز النان الطازج.</p>
+        <div class="card-footer">
+          <div class="card-price">319<span> ج . م </span></div>
+          <button class="add-btn" onclick="addToCart('باتر تشيكن')">+</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="menu-card visible" data-cat="indian">
+      <div class="card-img">
+        <img src="download.jfif" alt="بريياني لحم">
+      </div>
+      <div class="card-body">
+        <span class="card-origin">🇮🇳 هندي</span>
+        <h3 class="card-name">بريياني لحم</h3>
+        <p class="card-desc">أرز بسمتي مطبوخ مع اللحم والبهارات الهندية الأصيلة والزعفران.</p>
+        <div class="card-footer">
+          <div class="card-price">409<span> ج . م </span></div>
+          <button class="add-btn" onclick="addToCart('بريياني لحم')">+</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- American -->
+    <div class="menu-card visible" data-cat="american">
+      <div class="card-img">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=220&fit=crop" alt="سمارت بيف برغر">
+      </div>
+      <div class="card-body">
+        <span class="card-origin">🇺🇸 أمريكي</span>
+        <h3 class="card-name">سمارت بيف برغر</h3>
+        <p class="card-desc">برغر لحم أنغوس 200 جرام مع جبن الشيدر والبيض المقلي والخضار الطازجة.</p>
+        <div class="card-footer">
+          <div class="card-price">239<span> ج . م </span></div>
+          <button class="add-btn" onclick="addToCart('سمارت بيف برغر')">+</button>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ===================== EXPERIENCE ===================== -->
+<section class="experience" id="experience">
+  <div class="exp-content reveal">
+    <span class="section-tag">✦ تجربتنا</span>
+    <h2 class="section-title">أكثر من مجرد<br>وجبة طعام</h2>
+    <p class="section-sub">نؤمن بأن الطعام الرائع يبدأ من مكونات استثنائية، ويكتمل بتجربة لا تُنسى.</p>
+    <button class="btn-primary" style="margin-top:8px" onclick="document.getElementById('reservation').scrollIntoView({behavior:'smooth'})">احجز تجربتك</button>
+  </div>
+  <div class="exp-grid reveal">
+    <div class="exp-card">
+      <span class="exp-icon">👨‍🍳</span>
+      <h3>طهاة عالميون</h3>
+      <p>فريق من أفضل الطهاة المدربين في أشهر مدارس الطهي حول العالم.</p>
+    </div>
+    <div class="exp-card">
+      <span class="exp-icon">🥩</span>
+      <h3>مكونات طازجة</h3>
+      <p>نختار مكوناتنا يومياً من أفضل الموردين المحليين والعالميين.</p>
+    </div>
+    <div class="exp-card">
+      <span class="exp-icon">🌿</span>
+      <h3>خيارات صحية</h3>
+      <p>قائمة متنوعة تشمل خيارات نباتية وخالية من الغلوتين لجميع الأذواق.</p>
+    </div>
+    <div class="exp-card">
+      <span class="exp-icon">🎵</span>
+      <h3>أجواء مميزة</h3>
+      <p>موسيقى هادئة وديكور فاخر يجعل كل زيارة تجربة لا تُنسى.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== TESTIMONIALS ===================== -->
+<section class="testimonials" id="reviews">
+  <div class="reveal">
+    <span class="section-tag">✦ آراء زبائننا</span>
+    <h2 class="section-title">ماذا يقول ضيوفنا؟</h2>
+    <p class="section-sub">أكثر من 5000 زبون راضٍ — هذه بعض قصصهم معنا.</p>
+  </div>
+  <div class="reviews-grid reveal">
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">«تجربة استثنائية من أول زيارة! السوشي كان طازجاً جداً والرامن من أفضل ما تذوقته خارج اليابان.»</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">👨‍💼</div>
+        <div>
+          <div class="reviewer-name">حازم احمد</div>
+          <div class="reviewer-loc">فاقوس . الشرقية</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">«الكبسة هنا تذكرني بكبسة جدتي — نفس الطعم الأصيل. والخدمة ممتازة ومكان رائع لعائلتي.»</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">👩‍💼</div>
+        <div>
+          <div class="reviewer-name">مريم شاكر</div>
+          <div class="reviewer-loc">ميت غمر . الدقهلية</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="stars">★★★★★</div>
+      <p class="review-text">«باتر تشيكن مع خبز النان كان خيالياً! مكان رائع لمن يحب يجرب مطابخ العالم في مكان واحد.»</p>
+      <div class="reviewer">
+        <div class="reviewer-avatar">🧑‍💼</div>
+        <div>
+          <div class="reviewer-name">احمد ناجي</div>
+          <div class="reviewer-loc">المعادي . القاهرة</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== RESERVATION ===================== -->
+<section class="reservation" id="reservation">
+  <div class="res-content reveal">
+    <span class="section-tag">✦ الحجز</span>
+    <h2 class="section-title">احجز طاولتك<br>الآن</h2>
+    <p class="section-sub">احجز مكانك واستمتع بتجربة طعام لا تُنسى. متاح للحجز من الأحد إلى الخميس.</p>
+    <div style="margin-top:32px; display:flex; flex-direction:column; gap:16px;">
+      <div style="display:flex; gap:16px; align-items:center; color:var(--muted); font-size:0.9rem;">
+        <span style="font-size:1.4rem;">📍</span> الممشي السياحي - منطقة الداون تاون (MU-19) - العاصمه الادارية الجديدة - مصر
+      </div>
+      <div style="display:flex; gap:16px; align-items:center; color:var(--muted); font-size:0.9rem;">
+        <span style="font-size:1.4rem;">🕐</span> يومياً من 12:00 ظهراً حتى 12:00 منتصف الليل
+      </div>
+      <div style="display:flex; gap:16px; align-items:center; color:var(--muted); font-size:0.9rem;">
+        <span style="font-size:1.4rem;">📞</span> +20 1000020030 - +20 1100020030 - +20 1200020030
+      </div>
+    </div>
+  </div>
+  <div class="res-form reveal">
+    <h3 style="font-family:'Playfair Display',serif; font-size:1.4rem; margin-bottom:28px; color:var(--gold);">تفاصيل الحجز</h3>
+    <div class="form-row">
+      <div class="form-group">
+        <label>الاسم الكامل</label>
+        <input type="text" placeholder="حازم احمد">
+      </div>
+      <div class="form-group">
+        <label>رقم الجوال</label>
+        <input type="tel" placeholder="01xxxxxxxxx">
+      </div>
+    </div>
+    <div class="form-row">
+      <div class="form-group">
+        <label>التاريخ</label>
+        <input type="date">
+      </div>
+      <div class="form-group">
+        <label>الوقت</label>
+        <input type="time">
+      </div>
+    </div>
+    <div class="form-group">
+      <label>عدد الأشخاص</label>
+      <select>
+        <option>1 شخص</option>
+        <option>2 شخص</option>
+        <option>3 - 4 أشخاص</option>
+        <option>5 - 8 أشخاص</option>
+        <option>أكثر من 8</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label>المطبخ المفضل (اختياري)</label>
+      <select>
+        <option value="">لا أهمية</option>
+        <option>عربي</option>
+        <option>ياباني</option>
+        <option>إيطالي</option>
+        <option>مكسيكي</option>
+        <option>هندي</option>
+        <option>أمريكي</option>
+      </select>
+    </div>
+    <button class="res-btn" onclick="handleReservation()">✦ تأكيد الحجز</button>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <span class="logo">مذاق <span>العالم</span></span>
+      <p>مطعم يجمع أشهى نكهات العالم تحت سقف واحد، بجودة لا تُضاهى وتجربة لا تُنسى.</p>
+      <div class="social-links">
+        <a class="social-link" href="#">📘</a>
+        <a class="social-link" href="#">📸</a>
+        <a class="social-link" href="#">🐦</a>
+        <a class="social-link" href="#">▶️</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>القائمة</h4>
+      <ul>
+        <li><a href="#">المطبخ العربي</a></li>
+        <li><a href="#">المطبخ الياباني</a></li>
+        <li><a href="#">المطبخ الإيطالي</a></li>
+        <li><a href="#">المطبخ الهندي</a></li>
+        <li><a href="#">المشروبات</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>الشركة</h4>
+      <ul>
+        <li><a href="#">من نحن</a></li>
+        <li><a href="#">طاقمنا</a></li>
+        <li><a href="#">الوظائف</a></li>
+        <li><a href="#">المدونة</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>الدعم</h4>
+      <ul>
+        <li><a href="#">تواصل معنا</a></li>
+        <li><a href="#">الأسئلة الشائعة</a></li>
+        <li><a href="#">سياسة الخصوصية</a></li>
+        <li><a href="#">شروط الاستخدام</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 مذاق العالم. جميع الحقوق محفوظة.</p>
+    <p>تصميم وتطوير <a href="#" style="color:var(--gold);">حازم احمد محمد</a>hazem@ahmed.gmail.com</p>
+    <p style="color:var(--gold);">صُنع بـ ❤️ للنكهات الرائعة</p>
+  </div>
+</footer>
+
+<!-- TOAST -->
+<div class="toast" id="toast"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
